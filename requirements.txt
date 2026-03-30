@@ -1,0 +1,11 @@
+fastapi==0.116.1
+uvicorn==0.35.0
+langchain==0.3.27
+langgraph==0.6.6
+langchain-groq==0.3.8
+langchain-community==0.3.27
+langchain-experimental==0.3.4
+duckduckgo-search==8.1.1
+wikipedia==1.4.0
+yfinance==0.2.65
+langgraph-checkpoint-sqlite==2.0.11
